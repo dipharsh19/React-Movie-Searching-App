@@ -1,0 +1,133 @@
+/* General body styling */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0b0c2a;
+  color: white;
+}
+
+.app {
+  text-align: center;
+  padding: 0;
+  margin: 0;
+}
+
+/* Hero Banner Section */
+.hero {
+  position: relative;
+  height: 60vh;
+  background: url('/hero.png') center center/cover no-repeat; /* Place hero.png in public/ */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6); /* dark overlay */
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+  padding: 20px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+/* Netflix-like Search Bar */
+.search-bar {
+  margin: 30px auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  max-width: 600px;
+  background: #1c1c1c;
+  border-radius: 50px;
+  padding: 8px 16px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+.search-bar input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: white;
+  font-size: 1.1rem;
+  padding: 12px;
+}
+
+.search-bar input::placeholder {
+  color: #888;
+  font-style: italic;
+}
+
+.search-bar button {
+  border: none;
+  border-radius: 50px;
+  padding: 12px 20px;
+  font-size: 1rem;
+  background: #e50914; /* Netflix red */
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.search-bar button:hover {
+  background: #b20710;
+}
+
+/* Movies grid */
+.all-movies {
+  padding: 40px 20px;
+}
+
+.all-movies h2 {
+  margin-bottom: 20px;
+  font-size: 2rem;
+  text-align: left;
+}
+
+.all-movies ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+  list-style: none;
+  padding: 0;
+}
+
+.movie-card {
+  background: #1a1b3a;
+  padding: 15px;
+  border-radius: 12px;
+  transition: transform 0.2s ease;
+}
+
+.movie-card:hover {
+  transform: scale(1.05);
+}
+
+.movie-poster {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.movie-details {
+  margin-top: 10px;
+}
